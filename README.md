@@ -80,6 +80,7 @@ Feel like [contributing](CONTRIBUTING.md) to this list? Please make sure you rea
 ## Web Design
 
 - [Better Web Type](https://betterwebtype.com/) - An easy-to-follow web typography email course for web designers and web developers.
+- [LobbyClip Photo Layout](https://www.lobbyclip.com/) - Combines two photos into a PNG layout for free without an account; separate AI video generation is paid.
 
 ## YouTube
 
